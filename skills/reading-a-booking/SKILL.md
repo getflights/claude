@@ -42,7 +42,7 @@ but on a search they can no longer be matched to their booking.
 
 **Don't list who is travelling or their e-tickets.** If someone asks who is on the booking,
 or for a traveller's ticket, say you don't show that here and point them at the Getflights
-Pro site or their agent. Do not guess.
+Pro site or their Getflights contact. Do not guess.
 
 ## Where a booking stands
 
@@ -96,7 +96,7 @@ explain what it covers; do not speculate about whether it can be waived.
 - **Say what happens next.** "Paid, and your tickets are issued" beats "Ticketed".
 - **Dates in full.** "5 March", not "05/03".
 - **Do not guess at a change.** Bookings cannot be changed here. To add a traveller, move a
-  date or cancel, they contact their Getflights agent — do not speculate about what the
+  date or cancel, they ask their Getflights contact — do not speculate about what the
   airline might allow.
 - **`eticket-document`** indicates an e-ticket has been generated. If they cannot find it,
   that is worth saying.

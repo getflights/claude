@@ -260,7 +260,7 @@ Report:
   be asked here.
 
 A request cannot be changed from here, nor in Getflights Pro. For a change, e-mail
-Getflights or contact your Getflights agent.
+Getflights or ask your Getflights contact.
 
 ## What became of a request
 
@@ -297,4 +297,4 @@ Then:
   team hasn't sent it yet. Accepting or declining an offer happens in Getflights Pro.
   If `quote_search` isn't offered, say offers can't be checked here yet.
 - **Otherwise it is with Getflights' group team.** You can't see how far they are: a
-  request has no status you can read. If it's urgent, contact your Getflights agent.
+  request has no status you can read. If it's urgent, ask your Getflights contact.

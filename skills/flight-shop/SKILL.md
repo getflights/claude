@@ -1,6 +1,6 @@
 ---
 name: flight-shop
-description: Search scheduled flights for up to 9 travellers plus infants — one way, return or up to four legs — compare the flights and fares at your own Getflights prices, then price the one you choose, fill in the travellers and hold it as an option, the same as the "Up to 9 pax" search in Getflights Pro. Also carry on with a booking started in Getflights Pro. Use when someone wants flights or prices for a few travellers, asks to find, compare, hold or put a flight on option, wants to book seats on a scheduled flight for fewer than 10 people, or pastes a Getflights Pro booking link (…/booking/<id>/passengers).
+description: Search scheduled flights for up to 9 travellers plus infants — one way, return or up to four legs — compare the flights and fares at your own Getflights prices, then price the one you choose, fill in the travellers and hold it as an option, the same as the "Up to 9 pax" search in Getflights Pro. Also carry on with a booking started in Getflights Pro. Use when someone wants flights or prices for a few travellers, asks to find, compare, hold or put a flight on option, wants to book seats on a scheduled flight for fewer than 10 people, or pastes the link of a booking started in Getflights Pro.
 ---
 
 # Finding and holding a flight
@@ -191,7 +191,7 @@ the `contact`, and what is `missing`.
   Getflights Pro, from the booking-url. Stop here.
 - Refusals: `price_not_available` or `invalid_price_selected` mean the fare is gone; offer
   the next one. `no_booking_tool_configuration`: their account can't book flights; they
-  ask their Getflights agent.
+  ask their Getflights contact.
 
 ## 6. The travellers
 
@@ -285,7 +285,7 @@ It answers with `meta.quote-url`: the option in Getflights Pro. Give that link.
 | `passengers_incomplete` | It names the travellers and details still missing | Ask for those, then step 6 |
 | `take_option_not_available` | The airline wants it bought straight away | Buy it in Getflights Pro, from the booking-url |
 | `seat_selection_in_booking_tool` | Seats are chosen before booking | Finish it in Getflights Pro, from the booking-url |
-| `user_without_contact` | Their login isn't linked to them as a contact | They ask their Getflights agent to link it |
+| `user_without_contact` | Their login isn't linked to them as a contact | They ask Getflights to link it |
 | `staff_use_crm` | Signed in with a Getflights staff login | This plugin is for customers: sign in with a customer login |
 | `already_booked` | It was held or bought already | Give the link it names. Don't hold it again |
 | `internal_error` | Something went wrong; it can also be a wrong key | Read the booking first, see below |
@@ -297,9 +297,10 @@ let them check it in Getflights Pro.
 
 ## Carrying on from a booking link
 
-A Getflights Pro link `…/booking/<id>/passengers?digest=<key>` is a booking started in
-Getflights Pro. `<id>` is the booking and `digest` its key: read it with
-`pricing-session_read`, `id` = `<id>` and `params` `auth-token` = the `digest`, then go on
+Someone can paste the link of a booking they started in Getflights Pro, at the
+travellers. Its path holds `booking`, then the booking's id, then `passengers`, and its
+`digest` parameter holds the booking's key: read it with `pricing-session_read`, `id` =
+the booking's id and `params` `auth-token` = the `digest`, then go on
 from step 6 with what `meta.booking` says. If `result` is set, it is already booked: give
 that link.
 

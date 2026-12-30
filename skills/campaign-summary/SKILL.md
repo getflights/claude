@@ -98,7 +98,7 @@ Keep this layout every time, so a weekly reader can compare one run with the nex
    total is the campaign's own sum of the bookings made under it.
 
 Report what the records show. Do not guess why someone has not registered, and do not
-suggest actions. For changes to the event or its list, contact your Getflights agent.
+suggest actions. For changes to the event or its list, ask your Getflights contact.
 
 ## Running unattended
 

@@ -100,7 +100,7 @@ deposit_search
 
 One line per wallet, each in its own currency: its name and its available amount. An
 empty amount is 0.00. A negative amount is shown as it is, below zero; whether that
-matters is for the reader and their agent.
+matters is for the reader and their Getflights contact.
 
 Then what moved since the start of yesterday:
 
@@ -190,7 +190,7 @@ A section with nothing in it gets one line: "No departures today", "No open opti
 offers", "Nothing due in the next two weeks".
 
 Report what the records show. Do not guess why something is late, and do not suggest what
-to do beyond where it can be done. For changes to a booking, contact your Getflights agent.
+to do beyond where it can be done. For changes to a booking, ask your Getflights contact.
 
 ## Running unattended
 

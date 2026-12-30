@@ -48,7 +48,7 @@ before departure. Worth dealing with early; it holds groups up.
 **Infant / child / young adult** — airlines price these differently from adults, so a
 booking counts them separately. The thresholds vary by airline.
 
-## Terms you may hear from an agent
+## Terms you may hear from Getflights
 
 **GDS** — the airline reservation system a booking is held in.
 

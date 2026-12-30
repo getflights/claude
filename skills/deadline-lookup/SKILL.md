@@ -113,7 +113,7 @@ Show a completed deadline as **Completed** and a cancellation moment in the past
 - The contract and payment deadlines mark themselves done once the contract is signed or
   the payment is booked. A payment can take a few working days to be booked; until then
   its deadline stays open. If someone says they already paid or signed, report what the
-  deadline shows, mention that, and point them to their Getflights agent. Do not guess
+  deadline shows, mention that, and point them to their Getflights contact. Do not guess
   further why it is open.
 - `task-status` is Open or In Progress. Both mean not done.
 - **`due-date` is a UTC timestamp.** Convert it to local time before you take the date, as
@@ -161,9 +161,9 @@ group can be split over several references (`ABC123` and `DEF456`); give them al
 
 ## What you cannot do here
 
-You cannot mark a deadline done, move it, or upload a contract or a passenger list
-through Claude. Those happen in Getflights Pro, or through your Getflights agent. Do not
-suggest a deadline can be moved; that is for the agent to say.
+You cannot mark a deadline done, move it, or send in a signed contract or a passenger
+list through Claude. Those happen in Getflights Pro, or through your Getflights contact.
+Do not suggest a deadline can be moved; that is for Getflights to say.
 
 ## Output
 
